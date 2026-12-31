@@ -1,5 +1,5 @@
 /*
- * Shared helpers of the itfast.uz games, trimmed to what Code detective uses:
+ * Shared helpers of the itfast.uz games, trimmed to what JS Code Detective uses:
  * strings t(), DOM el(), localStorage store, lucide icons, stars, Web Audio
  * sounds, the top bar (sound / fullscreen / language), the result modal,
  * "how to play" and the stage/level board.
