@@ -188,7 +188,7 @@ python3 tools/verify_questions.py
 ## 🗂 Structure
 
 ```
-js-code-detective/
+javascript-code-detective/
 ├── index.html               # Page: top bar (exit, title, language, sound, fullscreen) + game stage
 ├── favicon.ico
 ├── css/
