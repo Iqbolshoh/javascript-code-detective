@@ -7,7 +7,8 @@ the local python3 and checks that
 
   * the program's output is exactly the answer `a` (trailing newline and the
     trailing space left by print(..., end=" ") aside),
-  * there are three distractors, all different from each other and from `a`.
+  * there are three distractors, all different from each other and from `a`
+    as the player sees them (leading/trailing spaces do not count).
 
     python3 tools/verify_questions.py
 """
@@ -39,7 +40,8 @@ def main() -> None:
             problems.append(f"exit code {run.returncode}: {run.stderr.strip()}")
         if out != q["a"]:
             problems.append(f"prints {out!r}, answer says {q['a']!r}")
-        if len(q["w"]) != 3 or len(set(q["w"])) != 3 or q["a"] in q["w"]:
+        shown = [x.strip() for x in [q["a"]] + q["w"]]  # a button hides leading/trailing spaces
+        if len(q["w"]) != 3 or len(set(shown)) != 4:
             problems.append(f"distractors {q['w']!r} are not three distinct wrong answers")
         if q.get("s") not in (1, 2, 3):
             problems.append(f"stage {q.get('s')!r} is not 1, 2 or 3")
