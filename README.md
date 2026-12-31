@@ -126,8 +126,8 @@ Each right answer gives **stage × 10** points, plus **one point per second left
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/Iqbolshoh/js-code-detective.git
-cd js-code-detective
+git clone https://github.com/Iqbolshoh/javascript-code-detective.git
+cd javascript-code-detective
 ```
 
 ### 2️⃣ Run it
