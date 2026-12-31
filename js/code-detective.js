@@ -1,5 +1,5 @@
 /*
- * Code detective (itfast.uz/games/code) — what does this Python print?
+ * JS Code Detective (itfast.uz/games/code) — what does this Python print?
  * Four answers, a clock and three hearts; 36 questions in 8 levels, 3 stages.
  * The game code is the site's, unchanged; only the boot at the bottom is
  * new (a static page: language switch, ?level=N routing).
@@ -11,7 +11,7 @@
     var t = GM.t, el = GM.el, store = GM.store, icon = GM.icon, stars = GM.stars, Sound = GM.Sound;
     var escapeHtml = GM.escapeHtml, modal = GM.modal, howTo = GM.howTo, lessonBoard = GM.lessonBoard, setRoute = GM.setRoute;
 
-    /* ─────────────────────────── Code detective ──────────────────────────── */
+    /* ────────────────────────── JS Code Detective ─────────────────────────── */
 
     // A short Python program; what does it print? Four answers, a clock, three hearts.
     // The answers were produced by running every snippet (tools/verify_questions.py re-runs them), never typed by hand.

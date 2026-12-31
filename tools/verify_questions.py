@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run every Code detective question and check its answer.
+"""Run every JS Code Detective question and check its answer.
 
 The answers in js/code-detective.js were produced by running each snippet,
 never typed by hand. This script keeps it that way: it runs each snippet with
